@@ -299,6 +299,20 @@
   @media (prefers-reduced-motion: reduce) {
     .store-btn { transition: none; }
   }
+  /* スマホ: カードを画面幅いっぱいに広げる */
+  @media (max-width: 600px) {
+    body { padding: 24px 0 48px; }
+    .hero, .group-title, .foot { padding-left: 14px; padding-right: 14px; }
+    .group { margin-bottom: 22px; }
+    .cards { gap: 8px; background: var(--paper); }
+    .card {
+      border-left: 0;
+      border-right: 0;
+      border-radius: 0;
+      padding: 18px 14px 20px;
+    }
+    .card::before, .card::after { display: none; }
+  }
 </style>
 
 <div class="page">
