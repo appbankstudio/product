@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>危険物乙4 体験型 実地演習＆予想問題 | ダウンロード</title>
+<meta name="description" content="乙種第4類危険物取扱者の対策アプリ。燃焼実験・消火ミッションなど全79ステージの実地演習と、予想問題5回分(175問)。各演習の1ステージ目は無料。">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:#eef2f0;text-align:center;padding:48px 20px;
+ background:linear-gradient(#1a2d3c 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,#1a2d3c 1px,transparent 1px) 0 0/40px 40px,#0d1a24}
+.w{max-width:480px;margin:0 auto}
+.brand{font-size:13px;letter-spacing:.2em;font-weight:700;color:#6aa3cf}
+img{width:132px;height:132px;border-radius:30px;margin-top:28px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+h1{margin-top:22px;font-size:24px;line-height:1.4;font-weight:900}
+p.lead{margin-top:14px;font-size:16px;line-height:1.7;color:#c5d1d7}
+.btn{display:block;margin-top:16px;padding:18px;border-radius:14px;font-size:19px;font-weight:900;text-decoration:none;color:#1b1206;background:#f0a95c}
+.btn.g{background:#eef2f0}
+.first{margin-top:34px}
+.note{margin-top:26px;font-size:13px;line-height:1.7;color:#8fa0aa}
+#auto{margin-top:18px;font-size:14px;color:#c5d1d7;display:none}
+</style>
+</head>
+<body>
+<div class="w">
+ <div class="brand">APPBANK STUDIO</div>
+ <img src="icon.png" alt="危険物乙4 アプリアイコン">
+ <h1>危険物乙4<br>体験型 実地演習＆予想問題</h1>
+ <p class="lead">燃焼実験・消火ミッション・立入検査など<br>全79ステージ+予想問題5回分(175問)<br>各演習の1ステージ目は無料で試せます</p>
+ <div id="auto">お使いの端末のストアを開いています…</div>
+ <div class="first">
+  <a class="btn" id="ios" href="https://apps.apple.com/jp/app/id6787448906">iPhone版 (App Store)</a>
+  <a class="btn g" id="android" href="https://play.google.com/store/apps/details?id=com.appbankstudio.kikenbutsu_otsu4">Android版 (Google Play)</a>
+ </div>
+ <p class="note">全ステージと予想問題は、買い切りで解放されます(月額なし)。<br>予想問題は独自に作成したもので、実際の試験問題ではありません。<br>試験の実施団体とは提携していません。</p>
+</div>
+<script>
+(function(){
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var and = /Android/.test(ua);
+  if (!ios && !and) return;
+  var a = document.getElementById("auto");
+  a.style.display = "block";
+  setTimeout(function(){
+    location.replace(document.getElementById(ios ? "ios" : "android").href);
+  }, 600);
+})();
+</script>
+</body>
+</html>
